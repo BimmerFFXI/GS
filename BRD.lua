@@ -161,8 +161,8 @@ function get_sets()
 		waist="Reiki Yotai",
 		left_ear="Alabaster Earring", -- 5/5
 		right_ear="Dedition Earring",
-		left_ring="Murky Ring", -- 10
-		right_ring={ name="Chirich Ring +1", bag="wardrobe2", priority=1},
+		left_ring={ name="Moonlight Ring", bag="wardrobe2", priority=2},
+		right_ring={ name="Moonlight Ring", bag="wardrobe3", priority=1},
 		back="Null Shawl",
 	}
 
