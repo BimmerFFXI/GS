@@ -55,8 +55,8 @@ function get_sets()
 	}
 	
 	sets.Weapons['Leaden Salute'] = {
-		main="Naegling",
-		sub="Kaja Knife",
+		main="Telopanos Saber",
+		sub="Tauret",
 		range="",
 	}
 
@@ -119,9 +119,9 @@ function get_sets()
 		hands="Malignance Gloves", --5
 		legs={ name="Samnuha Tights", augments={'STR+10','DEX+10','"Dbl.Atk."+3','"Triple Atk."+3',}},
 		feet="Malignance Boots", --5
-		neck="Null Loop", --5
+		neck="Iskur Gorget",
 		waist="Sailfi Belt +1",
-		left_ear="Crep. Earring",
+		left_ear="Alabaster Earring", --5
 		right_ear="Cessance Earring",
 		left_ring="Murky Ring", --10
 		right_ring="Epona's Ring", 
@@ -156,9 +156,9 @@ function get_sets()
 		hands="Malignance Gloves", --5
 		legs={ name="Samnuha Tights", augments={'STR+10','DEX+10','"Dbl.Atk."+3','"Triple Atk."+3',}},
 		feet="Malignance Boots", --5
-		neck="Null Loop", --5
+		neck="Iskur Gorget",
 		waist="Sailfi Belt +1",
-		left_ear="Crep. Earring",
+		left_ear="Alabaster Earring", --5
 		right_ear="Cessance Earring",
 		left_ring="Murky Ring", --10
 		right_ring="Epona's Ring", 
@@ -231,7 +231,7 @@ function get_sets()
 
 	-- Flurry - 45 Snapshot Needed
 	sets.Precast.RA.Flurry = set_combine(sets.Precast.RA, {
-		body="Laksa. Frac +3", -- 0/20
+		body="Laksa. Frac +4", -- 0/20
 	}) -- Totals 45/63
 
 	-- Flurry II - 30 Snapshot Needed
@@ -246,7 +246,7 @@ function get_sets()
 		hands={ name="Leyline Gloves", augments={'Accuracy+14','Mag. Acc.+13','"Mag.Atk.Bns."+13','"Fast Cast"+2',}}, -- 7  Need to update
 		legs={ name="Herculean Trousers", augments={'Mag. Acc.+7','"Fast Cast"+6',}},  -- 6
 		feet={ name="Carmine Greaves +1", augments={'HP+80','MP+80','Phys. dmg. taken -4',}}, -- 8
-		neck="Voltsurge Torque", -- 4
+		neck="Voltsurge Torque", -- 4-
 		waist="Plat. Mog. Belt",
 		left_ear="Loquac. Earring", -- 2
 		right_ear="Etiolation Earring", -- 1
@@ -261,19 +261,20 @@ function get_sets()
 	-- Ranged Attack Gear (Normal Midshot)
     sets.Midcast.RA = set_combine(sets.Midcast, {
 		ammo=Ammo.Bullet.RA,
-		head="Meghanada Visor +2",
-		body="Meg. Cuirie +2",
-		hands="Meg. Gloves +2",
-		legs="Mummu Kecks +2",
-		feet="Meg. Jam. +2",
-		neck="Ocachi Gorget",
-		waist="Elanid Belt",
-		left_ear={ name="Moonshade Earring", augments={'Rng.Atk.+4','TP Bonus +250',}},
-		right_ear="Volley Earring",
-		left_ring="Rajas Ring",
-		right_ring="Karieyh Ring",
-		back={ name="Belenus's Cape", augments={'AGI+20','Rng.Acc.+20 Rng.Atk.+20','"Store TP"+10',}}, --replace
-})
+		head="Ikenga's Hat",
+		body="Ikenga's Vest",
+		hands="Ikenga's Gloves",
+		legs="Chas. Culottes +3",
+		feet="Ikenga's Clogs",
+		neck="Iskur Gorget",
+		waist="Yemaya Belt",
+		left_ear="Telos Earring",
+		right_ear="Crep. Earring",
+		left_ring="Ilabrat Ring",
+		right_ring="Crepuscular Ring",
+		back={ name="Camulus's Mantle", augments={'AGI+20','Rng.Acc.+20 Rng.Atk.+20','Rng.Acc.+10','"Store TP"+10','Phys. dmg. taken-10%',}},
+    })
+
 
 	sets.Midcast.RA.ACC = set_combine(sets.Midcast.RA, {})
 
@@ -372,7 +373,7 @@ function get_sets()
 	-- Job Abilities
 	sets.JA = {}
 	sets.JA["Wild Card"] = {
-	    feet={ name="Lanun Bottes +3", augments={'Enhances "Wild Card" effect',}},
+	    feet={ name="Lanun Bottes +4", augments={'Enhances "Wild Card" effect',}},
 	}
 	sets.JA["Phantom Roll"] = {}
 	sets.JA["Random Deal"] = {
