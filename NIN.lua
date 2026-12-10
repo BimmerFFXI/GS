@@ -26,8 +26,8 @@ state.OffenseMode:options('TP','ACC','DT','PDL','SB','MEVA') -- ACC effects WS a
 state.OffenseMode:set('DT')
 
 --Modes for specific to Ninja
-state.WeaponMode:options('Heishi Shorinken','Savage Blade','Yagyu Darkblade','Tauret')
-state.WeaponMode:set('Heishi Shorinken')
+state.WeaponMode:options('Heishi Shorinken','Savage Blade','Yagyu Darkblade','Tauret','Dokoku')
+state.WeaponMode:set('Dokoku')
 
 elemental_ws = S{'Aeolian Edge', 'Blade: Teki', 'Blade: To','Blade: Chi','Blade: Ei','Blade: Yu'}
 
@@ -56,6 +56,11 @@ function get_sets()
 	sets.Weapons['Aeolian Edge'] = {
 		main="Tauret",
 		sub="Enchu +2",
+	}
+	
+		sets.Weapons['Dokoku'] = {
+		main="Dokoku",
+		sub="Uzura +2",
 	}
 
 	sets.Weapons.Shield = {}
@@ -105,18 +110,19 @@ function get_sets()
 
 	--Base TP set to build off
 	sets.OffenseMode.TP = {
-    	head="Hachi. Hatsu. +4",
-		neck="Combatant's Torque",
-		left_ear="Brutal Earring",
-		right_ear="Cessance Earring",
-		body="Hattori Ningi +3",
-    	hands={ name="Tatena. Gote +1", augments={'Path: A',}},
-		left_ring="Epona's Ring",
-		right_ring="Rajas Ring",
-    	back={ name="Andartia's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','"Dbl.Atk."+10','Damage taken-5%',}},
-   		waist={ name="Sailfi Belt +1", augments={'Path: A',}},
-		legs={ name="Tatena. Haidate +1", augments={'Path: A',}},
-		feet={ name="Tatena. Sune. +1", augments={'Path: A',}},
+    ammo="Date Shuriken",
+    head="Malignance Chapeau",
+    body="Hattori Ningi +3",
+    hands="Tatena. Gote +1",
+    legs="Malignance Tights",
+    feet="Tatena. Sune. +1",
+    neck="Null Loop",
+    waist="Sailfi Belt +1",
+    left_ear="Dedition Earring",
+    right_ear="Cessance Earring",
+    left_ring="Murky Ring",
+    right_ring="Gere Ring",
+    back={ name="Andartia's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','"Dbl.Atk."+10','Damage taken-5%',}},
 	}
 	--This set is used when OffenseMode is DT and Enaged (Augments the TP base set)
 	
@@ -362,6 +368,22 @@ function get_sets()
 		waist="Fotia Belt",
     	legs={ name="Nyame Flanchard", augments={'Path: B',}},
 		feet="Hattori Kyahan +3",
+	}
+	
+	sets.WS["Zeppo Mesho"] = {
+	    ammo="Seeth. Bomblet +1",
+		head="Nyame Helm",
+		body="Nyame Mail",
+		hands="Nyame Gauntlets",
+		legs="Nyame Flanchard",
+		feet="Hattori Kyahan +3",
+		neck="Rep. Plat. Medal",
+		waist="Sailfi Belt +1",
+		left_ear="Moonshade Earring",
+		right_ear="Odr Earring",
+		left_ring="Cornelia's Ring",
+		right_ring="Regal Ring",
+		back={ name="Andartia's Mantle", augments={'AGI+20','Accuracy+20 Attack+20','Weapon skill damage +10%',}},
 	}
 
 	sets.WS["Asuran Fists"] = {

@@ -58,18 +58,19 @@ function get_sets()
 
 	-- Standard Idle set with -DT, Refresh, Regen and movement gear
 	sets.Idle = {
-   		head="Malignance Chapeau",
-   		body="Malignance Tabard",
-   		hands="Malignance Gloves",
-    	legs="Malignance Tights",
-    	feet="Malignance Boots",
-   		neck="Null Loop",
-   		waist="Plat. Mog. Belt",
-   		left_ear="Sherida Earring",
-   		right_ear={ name="Skulk. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+12','Mag. Acc.+12','"Store TP"+4',}},
-    	left_ring="Defending Ring",
-    	right_ring="Epona's Ring",
-    	back="Null Shawl",
+		ammo="Staunch Tathlum +1",
+   		head="Malignance Chapeau", -- 6/6
+   		body="Malignance Tabard", -- 9/9
+		hands="Malignance Gloves", -- 5/5
+		legs="Malignance Tights", -- 7/7
+		feet="Skulk. Poulaines +3", -- 11/11
+		neck={ name="Asn. Gorget +2", augments={'Path: A',}},
+		waist="Reiki Yotai",
+		left_ear="Alabaster Earring", -- 5/5
+		right_ear={ name="Skulk. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+12','Mag. Acc.+12','"Store TP"+4',}},
+		left_ring="Moonlight Ring", -- 5/5
+		right_ring="Gere Ring",
+		back="Null Shawl",
     }
 	sets.Idle.Resting = set_combine(sets.Idle, {})
 	sets.Idle.TP = set_combine(sets.Idle, {})
@@ -96,36 +97,27 @@ function get_sets()
 
 	sets.OffenseMode = {}
 
-	--Base TP set to build off
+	--Base TP set to build off DT 36%
 	sets.OffenseMode.TP = {
-    	head="Pill. Bonnet +4",
-    	body="Pillager's Vest +3",
-    	hands="Malignance Gloves",
-    	legs="Meg. Chausses +2",
-    	feet="Malignance Boots",
-    	neck="Combatant's Torque",
-    	waist={ name="Sailfi Belt +1", augments={'Path: A',}},
-    	left_ear="Sherida Earring",
-    	right_ear={ name="Skulk. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+12','Mag. Acc.+12','"Store TP"+4',}},
-    	left_ring="Ilabrat Ring",
-    	right_ring="Epona's Ring",
-    	back="Null Shawl",
+		ammo="Aurgelmir Orb +1",
+		head="Skulker's Bonnet +3",
+		body="Pill. Vest +4",
+		hands="Malignance Gloves", -- 5/5
+		legs="Malignance Tights", -- 7/7
+		feet="Skulk. Poulaines +3", -- 11/11
+		neck={ name="Asn. Gorget +2", augments={'Path: A',}},
+		waist="Reiki Yotai",
+		left_ear="Alabaster Earring", -- 5/5
+		right_ear={ name="Skulk. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+12','Mag. Acc.+12','"Store TP"+4',}},
+		left_ring="Moonlight Ring", -- 5/5
+		right_ring="Gere Ring",
+		back="Null Shawl",
 	}
 
 	--This set is used when OffenseMode is DT and Enaged (Augments the TP base set)
 	sets.OffenseMode.DT = set_combine(sets.OffenseMode.TP, {
-   		head="Malignance Chapeau",
-   		body="Malignance Tabard",
-   		hands="Malignance Gloves",
-    	legs="Malignance Tights",
-    	feet="Malignance Boots",
-   		neck="Null Loop",
-   		waist="Plat. Mog. Belt",
-   		left_ear="Sherida Earring",
-   		right_ear={ name="Skulk. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+12','Mag. Acc.+12','"Store TP"+4',}},
-    	left_ring="Defending Ring",
-    	right_ring="Epona's Ring",
-    	back="Null Shawl",
+   		head="Malignance Chapeau", -- 6/6
+   		body="Malignance Tabard", -- 9/9
 	})
 
 	--This set is used when OffenseMode is ACC and Enaged (Augments the TP base set)
@@ -230,18 +222,19 @@ function get_sets()
 
 	--Default WS set base
 	sets.WS = {
-    	head="Pill. Bonnet +4",
-    	body={ name="Nyame Mail", augments={'Path: B',}},
+		ammo="Seeth. Bomblet +1",
+		head="Pill. Bonnet +4",
+		body="Skulker's Vest +3",
     	hands={ name="Nyame Gauntlets", augments={'Path: B',}},
-    	legs={ name="Nyame Flanchard", augments={'Path: B',}},
+		legs="Plun. Culottes +4",
     	feet={ name="Nyame Sollerets", augments={'Path: B',}},
-    	neck="Combatant's Torque",
-    	waist={ name="Sailfi Belt +1", augments={'Path: A',}},
-   		left_ear="Brutal Earring",
-   		right_ear="Odr Earring",
-   		left_ring="Cornelia's Ring",
-    	right_ring="Epona's Ring",
-    	back="Atheling Mantle"
+		neck={ name="Asn. Gorget +2", augments={'Path: A',}},
+		waist="Kentarch Belt +1",
+		left_ear="Sherida Earring",
+		right_ear="Moonshade Earring",
+		left_ring="Cornelia's Ring",
+		right_ring="Regal Ring",
+		back={ name="Toutatis's Cape", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','Weapon skill damage +10%',}},
 	}
 	--This set is used when OffenseMode is ACC and a WS is used (Augments the WS base set)
 	sets.WS.ACC = {}
@@ -275,9 +268,6 @@ function get_sets()
 		feet="Skulk. Poulaines +3",
 	})
 	sets.WS["Rudra\'s Storm"] = set_combine( sets.WS, {
-		neck="Fotia Gorget",
-		right_ear="Moonshade Earring",
-		waist="Fotia Belt",
 	})
 	
 
@@ -285,8 +275,7 @@ function get_sets()
 	sets.Custom = {}
 
 	sets.TreasureHunter = {
-		hands="Plun. Armlets +1",
-		feet="Skulk. Poulaines"
+		feet="Skulk. Poulaines +3",
 	}
 end
 

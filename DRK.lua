@@ -134,19 +134,20 @@ function get_sets()
 	}
 
 	sets.OffenseMode = {
-		ammo="Knobkierrie",
-		head="Sakpata's Helm",
-		body="Sakpata's Plate",
-		hands="Sakpata's Gauntlets",
-		legs="Sakpata's Cuisses",
-		feet="Sakpata's Leggings",
-		neck="Combatant's Torque",
-		waist="Sailfi Belt +1",
-		left_ear="Brutal Earring",
-		right_ear="Cessance Earring",
-		left_ring="Regal Ring",
-		right_ring="Flamma Ring",
-		back="Null Shawl",
+    sub="Utu Grip",
+    ammo="Aurgelmir Orb +1",
+    head="Hjarrandi Helm",
+    body="Sworn Platemail",
+    hands="Sakpata's Gauntlets",
+    legs="Sakpata's Cuisses",
+    feet="Sakpata's Leggings",
+    neck="Vim Torque +1",
+    waist="Sailfi Belt +1",
+    left_ear="Alabaster Earring",
+    right_ear="Dedition Earring",
+    left_ring="Moonlight Ring",
+    right_ring="Niqmaddu Ring",
+    back="Null Shawl",
 	}
 
 	--Base TP set to build off
@@ -236,18 +237,18 @@ function get_sets()
 	--WS Sets
 	sets.WS = {
 		ammo="Knobkierrie",
-		head="Nyame Helm",
-		body="Nyame Mail",
-		hands="Nyame Gauntlets",
-		legs="Nyame Flanchard",
-		feet="Nyame Sollerets",
-		neck="Rep. Plat. Medal",
-		waist="Sailfi Belt +1",
-		left_ear="Thrud Earring",
-		right_ear={ name="Heath. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+13','Mag. Acc.+13','Weapon skill damage +2%',}},
-		left_ring="Regal Ring",
-		right_ring="Cornelia's Ring",
-		back="Null Shawl",
+    head="Heath. Bur. +3",
+    body="Sworn Platemail",
+    hands="Nyame Gauntlets",
+    legs="Nyame Flanchard",
+    feet="Nyame Sollerets",
+    neck="Rep. Plat. Medal",
+    waist="Fotia Belt",
+    left_ear="Moonshade Earring",
+    right_ear={ name="Heath. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+13','Mag. Acc.+13','Weapon skill damage +2%',}},
+    left_ring="Cornelia's Ring",
+    right_ring="Niqmaddu Ring",
+    back="Alabaster Mantle",
 	}
 
 	--This set is used when OffenseMode is ACC and a WS is used (Augments the WS base set)
